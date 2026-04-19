@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "llmuuid"
+version = "0.1.0"
+description = "LLM watermarking library for embedding and detecting statistical watermarks"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "transformers>=4.30",
+    "scipy>=1.10",
+    "numpy>=1.24",
+    "nltk>=3.8",
+    "sentence-transformers>=2.2",
+    "sacrebleu>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
